@@ -5,6 +5,6 @@ int add(int a, int b) {
 }
 
 int main(void) {
-    printf("Hello from GitHub Actions! 2 + 3 = %d\n", add(2, 3));
+    printf("Hello from DEV1");
     return 0;
 }
